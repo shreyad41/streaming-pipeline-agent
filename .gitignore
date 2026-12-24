@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Generated files (anyone can recreate these by running the code)
+data/
+logs/
+
+# macOS
+.DS_Store
