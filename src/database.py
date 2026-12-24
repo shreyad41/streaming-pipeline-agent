@@ -42,6 +42,15 @@ CREATE TABLE IF NOT EXISTS pipeline_runs (
     rows_rejected INTEGER NOT NULL,
     error_message TEXT
 );
+CREATE TABLE IF NOT EXISTS quality_issues (
+    issue_id   INTEGER PRIMARY KEY AUTOINCREMENT,
+    file_date  TEXT NOT NULL,
+    check_name TEXT NOT NULL,
+    severity   TEXT NOT NULL,
+    observed   REAL,
+    expected   REAL,
+    details    TEXT NOT NULL
+);
 """
 
 
