@@ -11,3 +11,5 @@ EVENTS_PER_DAY = 1000
 RANDOM_SEED = 42
 
 VALID_EVENT_TYPES = ["content_view", "ad_impression", "ad_click"]
+DB_PATH = PROJECT_ROOT / "data" / "processed" / "streaming.db"
+LOG_PATH = PROJECT_ROOT / "logs" / "pipeline.log"
