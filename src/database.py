@@ -60,3 +60,9 @@ def connect(db_path: Path = config.DB_PATH) -> sqlite3.Connection:
     connection = sqlite3.connect(db_path)
     connection.executescript(SCHEMA)
     return connection
+
+def connect_read_only(db_path: Path = config.DB_PATH) -> sqlite3.Connection:
+    """Open the database so that any attempt to change it fails."""
+    connection = sqlite3.connect(f"{db_path.as_uri()}?mode=ro", uri=True)
+    connection.row_factory = sqlite3.Row
+    return connection

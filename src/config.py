@@ -13,3 +13,5 @@ RANDOM_SEED = 42
 VALID_EVENT_TYPES = ["content_view", "ad_impression", "ad_click"]
 DB_PATH = PROJECT_ROOT / "data" / "processed" / "streaming.db"
 LOG_PATH = PROJECT_ROOT / "logs" / "pipeline.log"
+
+MODEL_NAME = "gpt-6-luna"
