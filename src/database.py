@@ -51,6 +51,17 @@ CREATE TABLE IF NOT EXISTS quality_issues (
     expected   REAL,
     details    TEXT NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS incident_reports (
+    file_date           TEXT PRIMARY KEY,
+    created_at          TEXT NOT NULL,
+    summary             TEXT NOT NULL,
+    likely_cause        TEXT NOT NULL,
+    confidence          TEXT NOT NULL,
+    evidence            TEXT NOT NULL,
+    recommended_actions TEXT NOT NULL,
+    tools_used          TEXT NOT NULL
+);
 """
 
 

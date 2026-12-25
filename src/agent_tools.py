@@ -13,7 +13,7 @@ def run_query(sql: str, parameters: tuple = ()) -> list[dict]:
     connection = database.connect_read_only(config.DB_PATH)
     try:
         rows = connection.execute(sql, parameters).fetchmany(MAX_ROWS)
-        return [dict(row) for row in rows]
+        return [dict(row) for row in rows] or [{"message": "No rows found"}]
     finally:
         connection.close()
 
